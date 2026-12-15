@@ -3,7 +3,7 @@ import random
 
 # Step 1: Game Logic
 class TicTacToe:
-    def _init_(self):
+    def __init__(self):
         self.board = [' ' for _ in range(9)]  # 3x3 board
         self.current_winner = None
 
